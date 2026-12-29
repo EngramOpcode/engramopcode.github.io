@@ -26,6 +26,12 @@ main {
 }
 h1 { font-size: 2.5rem; line-height: 1.1; margin: 0 0 1rem; letter-spacing: -0.02em; }
 p { color: var(--muted); margin: 0 0 1.5rem; }
+.tagline { font-size: 1.2rem; color: var(--fg); margin-bottom: 2rem; }
+.defs { margin: 0 0 2.5rem; padding-left: 1rem; border-left: 2px solid var(--muted); }
+.defs div { display: flex; gap: 0.5rem; }
+.defs dt { font-weight: 600; }
+.defs dt::after { content: ":"; }
+.defs dd { margin: 0; color: var(--muted); font-style: italic; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 nav a { margin-right: 1.25rem; }
